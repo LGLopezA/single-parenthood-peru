@@ -8,9 +8,9 @@ The appendix continues the numbering of Appendices A–E in the paper.
 
 | Section | Tables | Pages | Contents |
 | --- | --- | --- | --- |
-| F | OA1 | 1–10 | Sensitivity to weighting, clustering, sample restrictions and alternative specifications |
-| G | OA2–OA5 | 11–17 | Alternative estimators, pre-event estimates, HonestDiD and cohort comparisons |
-| H | OA6 | 18 | Heterogeneity by pre-transition poverty status |
+| F | 18 | 1–10 | Sensitivity to weighting, clustering, sample restrictions and alternative specifications |
+| G | 19–22 | 11–17 | Alternative estimators, pre-event estimates, HonestDiD and cohort comparisons |
+| H | 23 | 18 | Heterogeneity by pre-transition poverty status |
 
 ## Citation
 
