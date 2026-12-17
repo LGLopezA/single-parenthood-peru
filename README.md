@@ -2,7 +2,7 @@
 
 Leonardo Lopez and Renzo Castellares (2026)
 
-[Read the Online Appendix](Online_Appendix.pdf) · [Download the PDF (v1.0.0)](https://github.com/LGLopezA/single-parenthood-peru/releases/download/v1.0.0/Online_Appendix.pdf)
+[Read the latest Online Appendix](https://github.com/LGLopezA/single-parenthood-peru/blob/main/Online_Appendix.pdf) · [Download PDF](https://github.com/LGLopezA/single-parenthood-peru/raw/refs/heads/main/Online_Appendix.pdf) · [Archived releases](https://github.com/LGLopezA/single-parenthood-peru/releases)
 
 The appendix continues the numbering of Appendices A–E in the paper.
 
@@ -14,4 +14,17 @@ The appendix continues the numbering of Appendices A–E in the paper.
 
 ## Citation
 
-Lopez, Leonardo, and Renzo Castellares. 2026. “Beyond Measured Poverty: Household Adjustment to Single Parenthood in Urban Peru.” Online Appendix, version 1.0.0. [GitHub release](https://github.com/LGLopezA/single-parenthood-peru/releases/tag/v1.0.0).
+If you use the appendix, please cite the paper.
+
+Lopez, Leonardo, and Renzo Castellares. 2026. “Beyond Measured Poverty: Household Adjustment to Single Parenthood in Urban Peru.” Working paper.
+
+[Download BibTeX](https://github.com/LGLopezA/single-parenthood-peru/raw/refs/heads/main/CITATION.bib)
+
+```bibtex
+@unpublished{LopezCastellares2026,
+  author = {Lopez, Leonardo and Castellares, Renzo},
+  title  = {Beyond Measured Poverty: Household Adjustment to Single Parenthood in Urban {Peru}},
+  year   = {2026},
+  note   = {Working paper}
+}
+```
