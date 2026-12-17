@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the online appendix using the following information."
+title: "Beyond Measured Poverty: Household Adjustment to Single Parenthood in Urban Peru (Online Appendix)"
+authors:
+  - family-names: Lopez
+    given-names: Leonardo
+  - family-names: Castellares
+    given-names: Renzo
+version: "1.0.0"
+url: "https://github.com/LGLopezA/single-parenthood-peru/releases/tag/v1.0.0"
+preferred-citation:
+  type: report
+  title: "Beyond Measured Poverty: Household Adjustment to Single Parenthood in Urban Peru (Online Appendix)"
+  authors:
+    - family-names: Lopez
+      given-names: Leonardo
+    - family-names: Castellares
+      given-names: Renzo
+  year: 2026
+  url: "https://github.com/LGLopezA/single-parenthood-peru/releases/tag/v1.0.0"
